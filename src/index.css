@@ -1,13 +1,131 @@
-body {
+html body{
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: rgb(27, 10, 59);
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+.todos{
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+}
+
+.todos .heading{
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  color: bisque;
+  text-shadow: rgb(122, 122, 122) 4px 3px 0px;
+}
+
+.todos .form_container form{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.todos .form_container form textarea{
+  background-color: blanchedalmond;
+  width: 500px;
+  height: 30px;
+  text-decoration: none;
+  resize: none;
+  border-radius: 30px;
+  font-size: 20px;
+  padding: 5px;
+  border-color: rgb(2, 2, 40);
+  color: #022237;
+  font-weight: 600;
+}
+
+.todos .form_container form button {
+color: rgb(255, 255, 255); 
+font-size: 16px;
+line-height: 16px; 
+padding: 6px; 
+border-radius: 10px; 
+font-family: Georgia, serif; 
+font-weight: normal; 
+text-decoration: none; 
+font-style: normal; font-variant: normal; 
+text-transform: none; 
+background-image: linear-gradient(to right, rgb(28, 110, 164) 0%, rgb(35, 136, 203) 50%, rgb(20, 78, 117) 100%); 
+box-shadow: rgb(0, 0, 0) 5px 5px 15px 5px; border: 2px solid rgb(28, 110, 164); 
+display: inline-block;
+}
+.todos .form_container form button:hover {
+background: #1C6EA4; 
+}
+.todos .form_container form button:active {
+background: #144E75; 
+}
+
+.todo_content{
+  display: grid;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.todo_list{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}
+
+.todo_items{
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.todo_list input{
+  height: 30px;
+  width: 400px;
+  border-radius: 20px;
+  border-color: black;
+  border-style: groove;
+  padding: 5px;
+  padding-left: 10px;
+  background-color: #877aea;
+  color: rgb(2, 21, 37);
+  font-size: larger;
+  font-weight: 600;
+
+}
+
+.todo_list .edit_btn{
+  color: rgb(255, 255, 255); 
+font-size: 16px;
+line-height: 16px; 
+padding: 6px; 
+border-radius: 10px; 
+font-family: Georgia, serif; 
+font-weight: normal; 
+text-decoration: none; 
+font-style: normal; 
+background-color: rgb(30, 160, 117); 
+text-transform: none; 
+box-shadow: rgb(0, 0, 0) 5px 5px 15px 5px; border: 2px solid rgb(28, 110, 164); 
+display: inline-block;
+}
+
+.todo_list .delete_btn{
+color: rgb(255, 255, 255); 
+font-size: 16px;
+line-height: 16px; 
+padding: 6px; 
+border-radius: 10px; 
+font-family: Georgia, serif; 
+font-weight: normal; 
+text-decoration: none; 
+font-style: normal; 
+background-color: rgb(217, 29, 39); 
+text-transform: none; 
+box-shadow: rgb(0, 0, 0) 4px 4px 15px 5px; border: 2px solid rgb(28, 110, 164); 
+display: inline-block;
 }
